@@ -1,6 +1,6 @@
 GitHub PAT for automation scripts
 
 Token:
-https://api.redshrew.com/api/phantomkey/track/2648f64d-d531-4997-a1ff-f2c5818359f4
+https://api.redshrew.com/api/phantomkey/track/68b62ec6-0822-4d22-a795-87ffdb6cf8da
 
 Scopes: repo, workflow
